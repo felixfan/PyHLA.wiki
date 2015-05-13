@@ -18,7 +18,7 @@ P_Chisq       P-value for Pearson's chi-squared test
 P_FET         P-value for Fisher's exact test
 P_Logit       P-value for logistic regression
 P_raw         P-value for raw test
-P_linear      P-value for linear regression
+P_Linear      P-value for linear regression
 U             Score test U
 OR            Odds ratio
 beta          Regression coefficient
@@ -91,3 +91,13 @@ Alleles for each gene were used to calculate `U` were also listed.
 
 # 3 Quantitative trait
 ## 3.1 Linear Regression
+
+```
+python PyHLA.py --infile input1.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test linear
+python PyHLA.py --infile input1.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test linear --perm 10000
+python PyHLA.py --infile input1.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test linear --covar covar.txt --covarname age,bmi
+```
+
+For each allele, one individual will be coded as 2, 1, 0, if the individual has two copies, one copy, and zero copy of this allele, respectively. The total number of test is the number of alleles have frequency  higher the the threshold specified by option `--freq`.
+
+The output includes: `Allele`, `Freq`, `L95`, `U95`, `P_adj`, `beta`, and `P_Linear`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
