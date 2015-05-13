@@ -78,6 +78,15 @@ Alleles for each gene were used to create the `2 x m` contingency tables were al
 
 ## 2.4 Score U Test
 
+```
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test score
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test score --perm 10000
+```
+
+Score test calculated the score test U using the formula proposed by Galta et al. (2005). The output includes: `Gen`e, and `U`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
+
+Alleles for each gene were used to calculate `U` were also listed.
+
 ## 2.5 Delta Test
 
 # 3 Quantitative trait
