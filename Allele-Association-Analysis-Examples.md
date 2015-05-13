@@ -61,3 +61,21 @@ python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR -
 For each allele, one individual will be coded as 2, 1, 0, if the individual has two copies, one copy, and zero copy of this allele, respectively. The total number of test is the number of alleles have frequency in cases or controls higher the the threshold specified by option `--freq`.
 
 The output includes: `Allele`, `A_case`, `B_case`, `A_ctrl`, `B_ctrl`, `F_case`, `F_ctrl`, `Freq`, `L95`, `U95`, `P_adj`, `OR`, and `P_Logit`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
+
+## 2.3 Raw Test
+
+```
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test raw
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test raw --perm 10000
+```
+
+Raw test performs a Pearson's chi-squared test on the `2 x m` contingency tables for each gene. `m` is the number of alleles have frequency in cases or controls higher the the threshold specified by option `--freq`.
+
+The output includes: `Gene`, `Chisq`, `DF`, `P_chisq`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
+
+## 2.4 Score U Test
+
+## 2.5 Delta Test
+
+# 3 Quantitative trait
+## 3.1 Linear Regression
