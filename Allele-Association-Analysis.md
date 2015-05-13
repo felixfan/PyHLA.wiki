@@ -60,3 +60,30 @@ Default value is allelic.
 
 A value between 0 and 1. Only alleles/allele groups have frequency higher than this threshold will be included in association analysis. Default value is 0. When `--perm` is specified, it is better to set a higher value than 0 to `--freq` to reduce permutation time.
 
+## 1.5 Adjustment for multiple testing (--adjust)
+
+```
+Bonferroni         Bonferroni single-step adjusted p-values
+Holm               Holm (1979) step-down adjusted p-values
+FDR                Benjamini & Hochberg (1995) step-up FDR control
+FDR_BY             Benjamini & Yekutieli (2001) step-up FDR control
+```
+
+## 1.6 Output file name (--out)
+
+Default value is `output.txt`.
+
+## 1.7 Print output to screen (--print)
+
+Specify `--print` will print all results to screen (still write results to the output file).
+
+## 1.8 Permutation (--perm)
+
+Number of permutation will be performed.
+
+For each permutation run, a simulated dataset is constructed from the original dataset by randomizing the assignment of phenotype status among individuals. The same individuals are used, maintaining the same LD structure and the original case/control ratio.
+
+Only simulated dataset with the same common alleles between cases and controls as the original dataset will be used. So assign a greater than zero value to `--freq` can speed up the permutation.  
+
+
+
