@@ -14,9 +14,9 @@ F_ctrl        Frequency of this allele in controls
 Freq          Frequency of this allele in cases and controls
 Chisq         Chi-square
 DF            Degree of freedom
-P_chisq       P-value for Pearson's chi-squared test
+P_Chisq       P-value for Pearson's chi-squared test
 P_FET         P-value for Fisher's exact test
-P_logistic    P-value for logistic regression
+P_Logit       P-value for logistic regression
 P_linear      P-value for linear regression
 U             Score test U
 OR            Odds ratio
@@ -25,8 +25,8 @@ L95           Lower bound of 95% confidence interval for odds ratio or regressio
 U95           Upper bound of 95% confidence interval for odds ratio or regression coefficient
 P_adj         Multiple testing adjusted p value 
 P_perm        P-value for permutation test
-PermN
-PermNA
+PermN         Number of permutation with statistic larger than the original data
+PermNA        Number of permutation with NA statistic
 ```
 
 # 2. Disease trait (Case/Control Study)
@@ -35,19 +35,29 @@ PermNA
 
 Fisher's exact test is the default option.
 ```
-python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05
-python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --perm 10000
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --perm 10000
 ```
 
 Pearson's chi-squared test
 ```
-python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --test chisq
-python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --test chisq --perm 10000
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test chisq
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test chisq --perm 10000
 ```
 
 For each allele, a 2 X 2 coningency table contains the count of this allele and the count of the other alleles in the same gene in cases and controls was created. The total number of test is the number of alleles have frequency in cases or controls higher the the threshold specified by option `--freq`.
 
-The output includes: `Allele`, `A_case`, `B_case`, `A_ctrl`, `B_ctrl`, `F_case`, `F_ctrl`, `Freq`, `OR`, `L95`, `U95`, `P_adj`. The output of Pearson's chi-squared test also includes: `Chisq`, `DF`, `P_chisq`. The output of Fisher's exact test also includes: `P_FET`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
+The output includes: `Allele`, `A_case`, `B_case`, `A_ctrl`, `B_ctrl`, `F_case`, `F_ctrl`, `Freq`, `OR`, `L95`, `U95`, `P_adj`. The output of Pearson's chi-squared test also includes: `Chisq`, `DF`, `P_Chisq`. The output of Fisher's exact test also includes: `P_FET`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
 
 
-## 2.2 
+## 2.2 Logistic Regression
+
+```
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test logistic
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test logistic --perm 10000
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test logistic --covar covar.txt --covarname age,bmi
+```
+
+For each allele, one individual will be coded as 2, 1, 0, if the individual has two copies, one copy, and zero copy of this allele, respectively. The total number of test is the number of alleles have frequency in cases or controls higher the the threshold specified by option `--freq`.
+
+The output includes: `Allele`, `A_case`, `B_case`, `A_ctrl`, `B_ctrl`, `F_case`, `F_ctrl`, `Freq`, `L95`, `U95`, `P_adj`, `OR`, and `P_Logit`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
