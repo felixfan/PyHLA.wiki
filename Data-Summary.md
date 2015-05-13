@@ -8,7 +8,7 @@ Summary statistics for the data in three level: gene level, allele level, and po
 
 * **Population level summary**: The number and frequency of individuals carry each allele.
 
-# Options
+# 1. Options
 
 ```
 --infile input0.txt　   [Mandatory]
@@ -18,7 +18,7 @@ Summary statistics for the data in three level: gene level, allele level, and po
 --print                 [Optimal]
 ```
 
-# Example of the output
+# 2. Example of the output
 
 ```
 python PyHLA.py --infile input0.txt --summary --print
