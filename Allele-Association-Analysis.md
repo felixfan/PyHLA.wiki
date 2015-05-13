@@ -42,3 +42,21 @@ When linear or logistic regression was used, assume A*01:01 is the test allele, 
 
 Default value is fisher.
 
+## 1.3 Genetic model to test (--model)
+
+When Pearson chi-squared test or Fisher's exact test was used, three genetic models can be specified.
+
+```
+allelic    compares one allele against the others group together
+dom        compares individuals carry one allele against individuals do not carry it
+rec        compares individuals carry homozygous of one allele against other individuals
+```
+
+Default value is allelic.
+
+**Note:** --model only effect when --test chisq or --test fisher is specified.
+
+## 1.4 Minimal allele/allele group frequency (--freq)
+
+A value between 0 and 1. Only alleles/allele groups have frequency higher than this threshold will be included in association analysis. Default value is 0. When `--perm` is specified, it is better to set a higher value than 0 to `--freq` to reduce permutation time.
+
