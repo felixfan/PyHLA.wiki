@@ -21,6 +21,10 @@ Summary statistics for the data in three level: gene level, allele level, and po
 # Example of the output
 
 ```
+python PyHLA.py --infile input0.txt --summary --print
+```
+
+```
 Sample size: 2000
 Number of cases: 1158
 Number of controls: 842
