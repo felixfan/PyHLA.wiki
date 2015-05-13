@@ -1,1 +1,10 @@
-Welcome to the PyHLA wiki!
+
+* [Input](https://github.com/felixfan/PyHLA/wiki/Input)
+* [Data Summary](https://github.com/felixfan/PyHLA/wiki/Data-Summary)
+* Quality Control
+* [Allele Association Analysis](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis)
+* [Allele Association Analysis Examples](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis-Examples)
+* Amino Acid Alignment
+* Amino Acid Association
+* Zygosity Test
+* Interaction Test
