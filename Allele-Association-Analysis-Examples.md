@@ -20,6 +20,7 @@ P_Logit       P-value for logistic regression
 P_raw         P-value for raw test
 P_Linear      P-value for linear regression
 U             Score test U
+Delta         Population frequency difference
 OR            Odds ratio
 beta          Regression coefficient
 L95           Lower bound of 95% confidence interval for odds ratio or regression coefficient
@@ -83,11 +84,20 @@ python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR -
 python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test score --perm 10000
 ```
 
-Score test calculated the score test U using the formula proposed by Galta et al. (2005). The output includes: `Gen`e, and `U`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
+Score test calculated the score test U using the formula proposed by Galta et al. (2005). The output includes: `Gene`, and `U`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
 
 Alleles for each gene were used to calculate `U` were also listed.
 
 ## 2.5 Delta Test
+
+```
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test delta
+python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR --test delta --perm 10000
+```
+
+Population frequency difference between cases and controls. Similar with `--test fisher --model dom`. The difference is that `--test fisher --model dom` only use alleles that are common in both cases and controls, but `--test delta` use all alleles (alleles only in cases or only in controls were also included). Another difference is that the odds ratio of `--test delta` is calculated with Haldane's correction of Woolf's method.
+
+The output includes: `Allele`, `Delta`, `P_FET`, `OR` and `P_adj`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
 
 # 3 Quantitative trait
 ## 3.1 Linear Regression
