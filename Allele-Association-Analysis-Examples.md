@@ -17,6 +17,7 @@ DF            Degree of freedom
 P_Chisq       P-value for Pearson's chi-squared test
 P_FET         P-value for Fisher's exact test
 P_Logit       P-value for logistic regression
+P_raw         P-value for raw test
 P_linear      P-value for linear regression
 U             Score test U
 OR            Odds ratio
@@ -71,7 +72,9 @@ python PyHLA.py --infile input0.txt --assoc --digit 4 --freq 0.05 --adjust FDR -
 
 Raw test performs a Pearson's chi-squared test on the `2 x m` contingency tables for each gene. `m` is the number of alleles have frequency in cases or controls higher the the threshold specified by option `--freq`.
 
-The output includes: `Gene`, `Chisq`, `DF`, `P_chisq`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
+The output includes: `Gene`, `Chisq`, `DF`, `P_raw`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
+
+Alleles for each gene were used to create the `2 x m` contingency tables were also listed.
 
 ## 2.4 Score U Test
 
