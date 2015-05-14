@@ -1,1 +1,1 @@
-                                             PyHLA
+  PyHLA: Python for HLA analysis: summary, quality control, association analysis, zygosity test, interaction test
