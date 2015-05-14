@@ -118,7 +118,7 @@ IID  age sex bmi
 
 **Note:** The order of individuals in covariates file does not have to be the same as the genotype input file. The number of individuals in covariates file also does not have to be the same as the genotype input file. Only the common individuals of both files were included in the analysis.
 
-1.12 Covariates name (--covarname)
+##1.12 Covariates name (--covarname)
 
 To select a particular subset of covariates, use `--covarname covarnames` command.
 
