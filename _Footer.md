@@ -1,1 +1,1 @@
-Python for HLA analysis: summary, quality control, association analysis, zygosity test, interaction test
+Python for HLA analysis: summary, quality control, association, zygosity, and interaction analysis
