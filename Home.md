@@ -5,6 +5,6 @@
 * [Allele Association Analysis](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis)
 * [Allele Association Analysis Examples](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis-Examples)
 * [Amino Acid Alignment](https://github.com/felixfan/PyHLA/wiki/Amino-Acid-Alignment)
-* Amino Acid Association
+* [Amino Acid Association](https://github.com/felixfan/PyHLA/wiki/Amino-Acid-Association)
 * Zygosity Test
 * Interaction Test
