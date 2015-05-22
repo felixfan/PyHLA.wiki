@@ -5,7 +5,7 @@ Methods for association analysis between HLA alleles and diseases.
 # 1 Options
 
 ```
---infile input0.txt　   [Mandatory]
+--file input0.txt　     [Mandatory]
 --assoc                 [Mandatory]
 --digit 4               [Default]
 --test fisher           [Default]
