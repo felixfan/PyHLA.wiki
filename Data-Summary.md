@@ -11,7 +11,7 @@ Summary statistics for the data in three level: gene level, allele level, and po
 # 1. Options
 
 ```
---file input0.txt　   [Mandatory]
+--file input0.txt　     [Mandatory]
 --summary               [Mandatory]
 --digit 4               [Default]
 --out output.txt        [Default]
