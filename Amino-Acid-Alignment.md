@@ -5,7 +5,7 @@ For each gene, amino acid sequences for all alleles were aligned together. Prote
 # Options
 
 ```
---infile input0.txt　   [Mandatory]
+--file input0.txt　   [Mandatory]
 --align                 [Mandatory]
 --out output.txt        [Default]
 --print                 [Optimal]
