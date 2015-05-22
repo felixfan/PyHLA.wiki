@@ -1,4 +1,4 @@
-# 1 HLA Types File (--infile)
+# 1 HLA Types File (--file)
 
 The input file is a white-space (space or tab) delimited file. The first two columns are mandatory: Individual ID and Phenotype. The Individual IDs are alphanumeric and should uniquely identify a person. The second column is phenotype which can be either a quantitative trait or an affection status. Affection status should be coded as 1 and 2 for unaffected and affected, respectively.
 
