@@ -2,6 +2,26 @@
 
 When an allele or residual was associated (p < 0.05) with the disease, tests for independence, difference in association, combined action, interaction and linkage disequilibrium (LD) are used to determine the strongest association.
 
+|Factor A|Factor B |Number of Cases|Number of Controls|
+|--------|---------|---------------|------------------|
+|+       |+        |x1             |y1                |
+|+       |-        |x2             |y2                |
+|-       |+        |x3             |y3                |
+|-       |-        |x4             |y4                |
+
+|Comparison                      |a       |b      |c     |d     |Test [Number]              |
+|--------------------------------|--------|-------|------|------|---------------------------|
+|A vs. non-A                     |x1+x2   |x3+x4  |y1+y2 |y3+y4 |[1] A associated?          |
+|B vs. non-B                     |x1+x3   |x2+x4  |y1+y3 |y2+y4 |[2] B associated?          |
+|++ vs. -+                       |x1      |x3     |y1    |y3    |[3] A associated in B-positives? |
+|+- vs. --                       |x2      |x4     |y2    |y4    |[4] A associated in B-negatives? |
+|++ vs. +-                       |x1      |x2     |y1    |y2    |[5] B associated in A-positives? |
+|-+ vs. --                       |x3      |x4     |y3    |y4    |[6] B associated in A-negatives? |
+|+- vs. -+                |x2      |x3     |y2    |y3  |[7] Difference between A and B associated?|
+|++ vs. --                       |x1      |x4     |y1    |y4    |[8] Combined A-B associated?     |
+|Association A and B in Cases    |x1      |x2     |x3    |x4    |[9] Linkage disequilibrium in cases|
+|Association A and B in Controls |y1      |y2     |y3    |y4    |[10] Linkage disequilibrium in controls|
+
 # Options
 
 ```
