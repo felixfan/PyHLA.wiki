@@ -5,7 +5,7 @@ When an allele or residual was associated (p < 0.05) with the disease, tests for
 # Options
 
 ```
---infile input0.txt　   [Mandatory]
+--file input0.txt　     [Mandatory]
 --interaction           [Mandatory]
 --test                  [Default]
 --level                 [Default]
