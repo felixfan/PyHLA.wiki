@@ -66,6 +66,8 @@ When low resolution HLA typing was used in the input file, the program takes the
 python PyHLA.py --file input0.txt --zygosity --consensus
 ```
 
+By default, Fisher's exact test was used. Each ID contains three parts: gene, position and residue. `Hom_P`, `Het_P` and `Zyg_P` is the p-value for testing homozygosity association, herterozygosity association and zygosity association, respectively. `Hom_OR`, `Het_OR` and `Zyg_OR` is odds ratio for testing homozygosity association, herterozygosity association and zygosity association, respectively. OR is the odds ratio calculated with Haldane's correction of Woolf's method.
+
 ```
 ID                         Hom_P       Het_P       Zyg_P  Hom_OR  Het_OR  Zyg_OR
 A_57_P                    1.0000      1.0000      0.0131  1.3833  0.0909 15.2161
