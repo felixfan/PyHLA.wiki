@@ -11,7 +11,7 @@ Summary statistics for the data in three level: gene level, allele level, and po
 # 1. Options
 
 ```
---infile input0.txt　   [Mandatory]
+--file input0.txt　   [Mandatory]
 --summary               [Mandatory]
 --digit 4               [Default]
 --out output.txt        [Default]
@@ -21,7 +21,7 @@ Summary statistics for the data in three level: gene level, allele level, and po
 # 2. Example of the output
 
 ```
-python PyHLA.py --infile input0.txt --summary --print
+python PyHLA.py --file input0.txt --summary --print
 ```
 
 ```
