@@ -5,7 +5,7 @@ If there are more than one amino acid in a position, a test will be performed fo
 # Options
 
 ```
---infile input0.txt　   [Mandatory]
+--file input0.txt　     [Mandatory]
 --assocAA               [Mandatory]
 --test                  [Default]
 --out output.txt        [Default]
@@ -18,7 +18,7 @@ Currently, only `--test fisher` and `--test chisq` are available for amino acid 
 # Example of the Output
 
 ```
-python PyHLA.py --infile input0.txt --assocAA --consensus
+python PyHLA.py --file input0.txt --assocAA --consensus
 ```
 
 By default, Fisher's exact test was used. Each `ID` contains three parts: gene, position and residue. `A_case` and  `B_case` are the number of cases carry and do not carry the residue at this position, respectively. `A_ctrl` and `B_ctrl` are the number of controls carry and do not carry the residue at this position, respectively. `P` denotes the p value of the test. `OR` is the odds ratio calculated with Haldane's correction of Woolf's method. `ACR` lists the alleles where the residue is present.
