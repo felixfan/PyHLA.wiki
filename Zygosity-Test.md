@@ -114,6 +114,8 @@ DRB1_73_A                 1.0000      0.0391      0.0421  0.9951  0.4925  2.0206
 python PyHLA.py --file input0.txt --zygosity --level allele --freq 0.05
 ```
 
+By default, Fisher's exact test and 4 digit allele was used.
+
 ```
 ID                         Hom_P       Het_P       Zyg_P  Hom_OR  Het_OR  Zyg_OR
 B*58:01                   0.4925      0.0830      0.3151  1.8212  0.8034  2.2669
