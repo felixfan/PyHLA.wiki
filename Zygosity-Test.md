@@ -18,7 +18,7 @@ When an allele or residual was associated (p < 0.05) with the disease, three tes
 # 1 Options
 
 ```
---infile input0.txt　   [Mandatory]
+--file input0.txt　     [Mandatory]
 --zygosity              [Mandatory]
 --test                  [Default]
 --level                 [Default]
