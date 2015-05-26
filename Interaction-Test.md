@@ -2,12 +2,16 @@
 
 When an allele or residual was associated (p < 0.05) with the disease, tests for independence, difference in association, combined action, interaction and linkage disequilibrium (LD) are used to determine the strongest association.
 
+Table 1 Number of individuals with/without (+/-) factor A and/or factor B.
+
 |Factor A|Factor B |Number of Cases|Number of Controls|
 |--------|---------|---------------|------------------|
 |+       |+        |x1             |y1                |
 |+       |-        |x2             |y2                |
 |-       |+        |x3             |y3                |
 |-       |-        |x4             |y4                |
+
+Table 2 Summary of the ten tests (2x2 Tables)
 
 |Comparison                      |a       |b      |c     |d     |Test [Number]              |
 |--------------------------------|--------|-------|------|------|---------------------------|
