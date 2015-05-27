@@ -21,10 +21,20 @@ Table 2 Summary of the ten tests (2x2 Tables)
 |+- vs. --                       |x2      |x4     |y2    |y4    |[4] A associated in B-negatives? |
 |++ vs. +-                       |x1      |x2     |y1    |y2    |[5] B associated in A-positives? |
 |-+ vs. --                       |x3      |x4     |y3    |y4    |[6] B associated in A-negatives? |
-|+- vs. -+                |x2      |x3     |y2    |y3  |[7] Difference between A and B associated?|
-|++ vs. --                       |x1      |x4     |y1    |y4    |[8] Combined A-B associated?     |
+|+- vs. -+                |x2      |x3     |y2    |y3  |[7] Difference between A and B association?|
+|++ vs. --                       |x1      |x4     |y1    |y4    |[8] Combined A-B association?     |
 |Association A and B in Cases    |x1      |x2     |x3    |x4    |[9] Linkage disequilibrium in cases|
 |Association A and B in Controls |y1      |y2     |y3    |y4    |[10] Linkage disequilibrium in controls|
+
+```
+Both test 3 and test 4 are significant: A is associated with the disease independently of B.
+Both test 5 and test 6 are significant: B is associated with the disease independently of A.
+Both test 3 and test 5 are significant: A and B show interaction.
+Test 7 is significant: Difference between A and B is associated with the disease.
+Test 8 is significant: A and B have combined action.
+Test 9 is significant: A and B are in LD in cases.
+Test 10 is significant: A and B are in LD in controls.
+```
 
 # 2 Options
 
@@ -67,7 +77,6 @@ Specify `--print` will print all results to screen (still write results to the o
 ## 2.7 Consensus sequence (--consensus)
 
 When low resolution HLA typing was used in the input file, the program takes the consensus string of all possible high-resolution HLA typings, marking polymorphic amino acid positions as unknown.
-
 
 
 
