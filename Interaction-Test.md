@@ -78,5 +78,6 @@ Specify `--print` will print all results to screen (still write results to the o
 
 When low resolution HLA typing was used in the input file, the program takes the consensus string of all possible high-resolution HLA typings, marking polymorphic amino acid positions as unknown.
 
+# 3 Examples
 
 
