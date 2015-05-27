@@ -85,6 +85,8 @@ When low resolution HLA typing was used in the input file, the program takes the
 python PyHLA.py --file input0.txt --interaction --consensus
 ```
 
+By default, Fisher's exact test was used. Each ID contains three parts: gene, position and residue. OR is the odds ratio calculated with Haldane's correction of Woolf's method. P3-P10 and OR3-OR10 are the p-value and odds ratio for tests listed in table 2, respectively.
+
 ```
 ID1         ID2                   P3          P4          P5          P6          P7          P8          P9         P10       OR3       OR4       OR5       OR6       OR7       OR8       OR9      OR10
 A_57_P      B_45_T            0.3897      0.0365      0.0456      1.0000      0.4365      0.0234      1.0000      1.0000      4.71     11.64      1.21      3.00      3.88     14.14      0.58      1.44
@@ -115,6 +117,8 @@ A_57_P      DQB1_53_L         0.0287      0.4765      0.0488      1.0000      0.
 ```
 python PyHLA.py --file input0.txt --interaction --level allele --freq 0.01
 ```
+
+By default, Fisher's exact test and 4 digit allele was used.
 
 ```
 ID1         ID2                   P3          P4          P5          P6          P7          P8          P9         P10       OR3       OR4       OR5       OR6       OR7       OR8       OR9      OR10
