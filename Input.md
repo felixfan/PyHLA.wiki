@@ -37,4 +37,4 @@ IID  age sex bmi
 
 **Note:** Name of trait should not include any white-space. The order of individuals in covariates file does not have to be the same as the genotype input file. The number of individuals in covariates file also does not have to be the same as the genotype input file. Only the common individuals of both files were included in the analysis. See `covar.txt` for an example.
 
-[home](https://github.com/felixfan/PyHLA/wiki)
+[home](https://github.com/felixfan/PyHLA/wiki)   [Next](https://github.com/felixfan/PyHLA/wiki/Data-Summary)
