@@ -59,3 +59,6 @@ Population level summary
              A*02:03           108        0.0933            82        0.0974
       ...(truncated)
 ```
+
+
+[home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Input)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis)
