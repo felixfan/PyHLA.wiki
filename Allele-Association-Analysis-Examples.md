@@ -112,4 +112,4 @@ For each allele, one individual will be coded as 2, 1, 0, if the individual has 
 
 The output includes: `Allele`, `Freq`, `L95`, `U95`, `P_adj`, `beta`, and `P_Linear`. When `--perm` is used, `P_perm`, `PermN` and  `PermNA` are added to the output.
 
-[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Data-Summary)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis-Examples)
+[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis)  [Next](https://github.com/felixfan/PyHLA/wiki/Amino-Acid-Alignment)
