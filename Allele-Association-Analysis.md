@@ -134,3 +134,5 @@ For example,
 ```
 
 **Note:** if `--covarname covarnames` command is not specified, all covariates in cov.txt will be used.
+
+[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Data-Summary)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis-Examples)
