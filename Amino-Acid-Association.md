@@ -38,3 +38,5 @@ DRB1_13_S                510     648     388     454   0.38704    0.92	DRB1*03:0
 DRB1_13_Y                 97    1061      75     767   0.68689    0.93	DRB1*07:01,DRB1*09:07
 ...
 ```
+
+[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Data-Summary)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis-Examples)
