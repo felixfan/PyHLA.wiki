@@ -39,4 +39,4 @@ DRB1_13_Y                 97    1061      75     767   0.68689    0.93	DRB1*07:0
 ...
 ```
 
-[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Amino-Acid-Alignment)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis-Examples)
+[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Amino-Acid-Alignment)  [Next](https://github.com/felixfan/PyHLA/wiki/Zygosity-Test)
