@@ -122,4 +122,4 @@ B*58:01                   0.4925      0.0830      0.3151  1.8212  0.8034  2.2669
 DQA1*02:01                0.1676      0.3188      0.0602  0.5688  1.1873  0.4791
 ```
 
-[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Data-Summary)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis-Examples)
+[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Amino-Acid-Association)  [Next](https://github.com/felixfan/PyHLA/wiki/Interaction-Test)
