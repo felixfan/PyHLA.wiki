@@ -61,4 +61,4 @@ Population level summary
 ```
 
 
-[home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Input)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis)
+[Home](https://github.com/felixfan/PyHLA/wiki) [Previous](https://github.com/felixfan/PyHLA/wiki/Input)  [Next](https://github.com/felixfan/PyHLA/wiki/Allele-Association-Analysis)
