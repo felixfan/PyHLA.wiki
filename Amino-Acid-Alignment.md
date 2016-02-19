@@ -1,6 +1,6 @@
 # Amino Acid Alignment
 
-For each gene, amino acid sequences for all alleles were aligned together. Protein sequence alignments were downloaded from [IMGT/HLA](https://www.ebi.ac.uk/ipd/imgt/hla/), the current release `Release 3.20.0, 2015-04-17` was used.
+For each gene, amino acid sequences for all alleles were aligned together. Protein sequence alignments were downloaded from [IMGT/HLA](https://www.ebi.ac.uk/ipd/imgt/hla/), the current release `Release 3.23.0, 2016-01-19` was used.
 
 # Options
 
